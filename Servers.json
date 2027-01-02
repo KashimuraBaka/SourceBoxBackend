@@ -1,5 +1,5 @@
 {
-  "update_time": 1798777954,
+  "update_time": 1798863339,
   "data": {
     "僵尸乐园": [
       {
@@ -25,6 +25,10 @@
       {
         "mode": "ze",
         "ip": "cs5.zombieden.cn:27016"
+      },
+      {
+        "mode": "ze",
+        "ip": "cs6.zombieden.cn:27050"
       },
       {
         "mode": "mg",
